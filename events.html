@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diwali Ke Paanch Din 🪔</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Diwali Color Palette: Deep Blue (#0D0D1E), Gold (#FFD700), Sparkle Orange (#FF4500) */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: #0D0D1E; /* Deep Night Blue */
+            min-height: 100vh;
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Sparkles for Background */
+        .sparkle {
+            position: absolute;
+            color: #FFD700;
+            font-size: 16px;
+            animation: sparkle 6s infinite;
+        }
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0.5) rotate(0deg); }
+            50% { opacity: 1; transform: scale(1) rotate(180deg); }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #FFD700;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+            animation: titleGlow 3s ease-in-out infinite alternate;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            color: #FF8C00;
+        }
+
+        @keyframes titleGlow {
+            from { filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.2)); }
+            to { filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.6)); }
+        }
+
+        /* Cards Container - Adjusted for 5 cards in a grid */
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+            padding: 0 1rem;
+        }
+
+        /* Flip Card Styles */
+        .flip-card {
+            background-color: transparent;
+            width: 100%;
+            height: 280px;
+            perspective: 1000px;
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+            cursor: pointer;
+        }
+
+        .flip-card:hover .flip-card-inner { transform: rotateY(180deg); }
+
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 2px solid rgba(255, 215, 0, 0.5);
+        }
+
+        .flip-card-front {
+            background: rgba(255, 255, 255, 0.05); /* Slightly transparent */
+            backdrop-filter: blur(5px);
+            color: #FFD700;
+        }
+
+        .flip-card-back {
+            background: linear-gradient(135deg, #FF4500 0%, #FF8C00 100%);
+            color: white;
+            transform: rotateY(180deg);
+        }
+
+        .card-emoji { font-size: 3rem; margin-bottom: 1rem; animation: pulse 2s infinite; }
+        .card-text { font-size: 1.4rem; font-weight: 600; line-height: 1.4; color: #0D0D1E; } /* Dark text for light back */
+
+        .back-illustration { font-size: 4rem; margin-bottom: 1rem; }
+        .back-message { font-size: 1.1rem; font-style: italic; opacity: 0.9; color: #0D0D1E; }
+
+        /* Next Button */
+        .next-button {
+            background: linear-gradient(45deg, #FFD700, #FF4500);
+            color: #0D0D1E;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(255, 140, 0, 0.5);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 3rem;
+        }
+        .next-button:hover { transform: translateY(-3px); box-shadow: 0 15px 35px rgba(255, 140, 0, 0.7); }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="page-title">Diwali Ke Paanch Din ✨</h1>
+        <p class="subtitle">इन पाँच दिनों की हर रस्म में, तुम मेरे लिए ख़ास हो, मेरी BOBO!</p>
+
+        <div class="cards-container">
+            <div class="flip-card" style="animation-delay: 0.2s;">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">💍</div>
+                        <div class="card-text">1. धनतेरस (Dhanteras)</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="back-illustration">🪙</div>
+                        <div class="back-message">तुम मेरी ज़िंदगी की सबसे बड़ी 'धन' हो। तुम्हारी मुस्कान से ज़्यादा कीमती और कुछ नहीं! *(BOBO ki dhan)*</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" style="animation-delay: 0.4s;">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">🪔</div>
+                        <div class="card-text">2. छोटी दिवाली (Choti Diwali)</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="back-illustration">🕯️</div>
+                        <div class="back-message">यह दिन 'नरक चतुर्दशी' कहलाता है। तुम मेरी ज़िंदगी से हर अँधेरे और परेशानी को दूर करती हो। *(Meri Diwali ka pehla diya)*</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" style="animation-delay: 0.6s;">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">💥</div>
+                        <div class="card-text">3. बड़ी दिवाली (Badi Diwali)</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="back-illustration">🎆</div>
+                        <div class="back-message">तुम ही मेरी 'लक्ष्मी' हो! मेरी हर ख़ुशी तुमसे शुरू होती है। इस दिवाली हम साथ मिलकर सबसे ज़्यादा चमकेंगे! *(My Lakshmi)*</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" style="animation-delay: 0.8s;">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">🏔️</div>
+                        <div class="card-text">4. गोवर्धन पूजा (Govardhan Puja)</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="back-illustration">💪</div>
+                        <div class="back-message">जिस तरह गोवर्धन ने सबकी रक्षा की, तुम मेरी ताकत और मेरा सहारा हो। मैं हमेशा तुम्हारी रक्षा करूँगा। *(My rock, my support)*</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card" style="animation-delay: 1.0s;">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-emoji">👫</div>
+                        <div class="card-text">5. भाई दूज (Bhai Dooj)</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="back-illustration">♾️</div>
+                        <div class="back-message">यह दिन रिश्तों को मज़बूत करता है। मैं तुमसे दोस्ती, प्यार और हर बंधन में हमेशा साथ रहूँगा। *(Humara Bandhan)*</div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div style="text-align: center;">
+            <a href="journey.html" class="next-button">Our Journey & Collage Photos <span style="font-size: 1.5em; margin-left: 5px;">📸</span></a>
+        </div>
+    </div>
+
+    <script>
+        function createSparkles() {
+            const body = document.body;
+            for (let i = 0; i < 20; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.classList.add('sparkle');
+                sparkle.style.top = '${Math.random() * 100}vh';
+                sparkle.style.left = '${Math.random() * 100}vw';
+                sparkle.style.animationDelay = '${Math.random() * 6}s';
+                body.appendChild(sparkle);
+            }
+        }
+        document.addEventListener('DOMContentLoaded', createSparkles);
+    </script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Celebration of Us & Love Letter 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* Diwali Color Palette: Deep Blue (#0D0D1E), Gold (#FFD700), Sparkle Orange (#FF4500) */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            background: #0D0D1E;
+            position: relative;
+            overflow-x: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        /* Floating hearts/sparks background */
+        .floating-element {
+            position: absolute;
+            color: #FFD700;
+            font-size: 20px;
+            animation: float 6s ease-in-out infinite;
+            opacity: 0.6;
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.5; }
+            50% { transform: translateY(-30px) rotate(10deg); opacity: 0.8; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            max-width: 700px;
+            width: 90%;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+            border-radius: 25px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            border: 2px solid #FFD700;
+            animation: popupEntrance 0.8s ease-out;
+        }
+
+        @keyframes popupEntrance {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #FFD700;
+            margin-bottom: 2rem;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+        }
+
+        /* Cake Cutting Section */
+        .cake-section {
+            margin-bottom: 3rem;
+            border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+            padding-bottom: 2rem;
+        }
+        .cake-section h2 {
+            font-size: 2rem;
+            color: #FF8C00;
+            margin-bottom: 1rem;
+        }
+        .cake-gif {
+            max-width: 90%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(255, 140, 0, 0.5);
+            margin: 1rem 0;
+        }
+
+        /* Love Letter */
+        .love-letter {
+            text-align: left;
+            padding: 30px;
+            background: #fff8e1; /* Letter paper color */
+            color: #333;
+            border-radius: 10px;
+            box-shadow: 0 0 30px rgba(255, 140, 0, 0.4);
+            line-height: 1.8;
+            font-family: 'Times New Roman', serif;
+        }
+        .letter-content {
+            white-space: pre-wrap;
+            font-size: 1.1rem;
+        }
+        .signature {
+            display: block;
+            margin-top: 20px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #FF4500;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-element" style="top: 15%; left: 10%;">⭐</div>
+    <div class="floating-element" style="top: 80%; right: 15%;">🪔</div>
+    <div class="floating-element" style="top: 50%; left: 85%;">💖</div>
+    
+    <div class="container">
+        <h1 class="title">A Grand Finale! 🎉</h1>
+        
+        <div class="cake-section">
+            <h2>तुम्हारे लिए हमारी खुशियों का केक! 🎂</h2>
+            <img src="images/cake_cutting.gif" alt="Cake Cutting Animation" class="cake-gif">
+            <p style="color: #FFD700; font-style: italic;">यह केक हमारे साथ के हर मीठे पल का प्रतीक है। हर नई शुरुआत पर हम ऐसे ही celebrate करेंगे!</p>
+        </div>
+        
+        <div class="love-letter">
+            <p class="letter-content">
+                मेरी जान, BOBO,
+                
+                यह छोटी सी वेबसाइट, तुम्हारे लिए मेरा ढेर सारा प्यार है। हर इवेंट, हर तस्वीर, हर चमकती रोशनी सिर्फ तुम्हारी वजह से है। 
+                
+                तुम मेरी ज़िन्दगी की सबसे बड़ी 'लक्ष्मी' हो। तुम्हारे आने से मेरी जिंदगी में हर दिन दिवाली है। तुम मेरा दिया हो, मेरी रोशनी हो, मेरी ख़ुशी हो।
+                
+                इस दिवाली, और आने वाले हर दिन, मैं तुम्हें वो सब कुछ देने का वादा करता हूँ जो तुम deserve करती हो।
+                
+                Happy Diwali, my love.
+            </p>
+            <span class="signature">Tumhara Pyaar ❤️</span>
+        </div>
+    </div>
+</body>
+</html>
